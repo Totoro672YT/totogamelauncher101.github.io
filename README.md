@@ -1,2 +1,2 @@
 # totogamelauncher101.github.io
-Launcher for my HTML games, AI or not.
+Launcher for my AI generated creations that i have nowhere to put them at
